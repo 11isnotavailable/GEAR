@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>annpath</key>
+	<string>./dataset_processed/SDD/bookstore0/ann.csv</string>
+	<key>dataset</key>
+	<string>SDD</string>
+	<key>matrix</key>
+	<array>
+		<real>1.0</real>
+		<real>0.0</real>
+		<real>1.0</real>
+		<real>0.0</real>
+	</array>
+	<key>name</key>
+	<string>bookstore0</string>
+	<key>order</key>
+	<array>
+		<integer>0</integer>
+		<integer>1</integer>
+	</array>
+	<key>other_files</key>
+	<dict>
+		<key>rgb_image</key>
+		<string>./dataset_processed/SDD/bookstore0/reference.jpg</string>
+		<key>segmentation_image</key>
+		<string>./dataset_processed/SDD/bookstore0/segmentation.jpg</string>
+	</dict>
+	<key>paras</key>
+	<array>
+		<integer>1</integer>
+		<integer>30</integer>
+	</array>
+	<key>video_path</key>
+	<string>./videos/sdd_bookstore_0.mov</string>
+</dict>
+</plist>

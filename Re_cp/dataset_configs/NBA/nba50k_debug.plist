@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>anntype</key>
+	<string>coordinate</string>
+	<key>dataset</key>
+	<string>NBA</string>
+	<key>dimension</key>
+	<integer>2</integer>
+	<key>scale</key>
+	<real>1.0</real>
+	<key>scale_vis</key>
+	<real>1.0</real>
+	<key>test</key>
+	<array>
+		<string>11.30.2015.HOU.at.DET_316</string>
+	</array>
+	<key>train</key>
+	<array>
+		<string>11.04.2015.BOS.at.IND_110</string>
+	</array>
+	<key>type</key>
+	<string>foot</string>
+	<key>val</key>
+	<array>
+		<string>01.03.2016.POR.at.DEN_393</string>
+	</array>
+</dict>
+</plist>

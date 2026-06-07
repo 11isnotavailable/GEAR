@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>annpath</key>
+	<string>./dataset_processed/NBA/12.12.2015.LAL.at.HOU_58/ann.csv</string>
+	<key>dataset</key>
+	<string>NBA</string>
+	<key>matrix</key>
+	<array>
+		<real>10.0</real>
+		<real>0.0</real>
+		<real>10.0</real>
+		<real>0.0</real>
+	</array>
+	<key>name</key>
+	<string>12.12.2015.LAL.at.HOU_58</string>
+	<key>order</key>
+	<array>
+		<integer>1</integer>
+		<integer>0</integer>
+	</array>
+	<key>other_files</key>
+	<dict>
+		<key>rgb_image</key>
+		<string>./dataset_processed/NBA/NBA_court.png</string>
+		<key>segmentation_image</key>
+		<string>./dataset_processed/NBA/NBA_seg.png</string>
+	</dict>
+	<key>paras</key>
+	<array>
+		<integer>10</integer>
+		<integer>25</integer>
+	</array>
+	<key>video_path</key>
+	<string>none</string>
+</dict>
+</plist>
